@@ -4,6 +4,8 @@ services:
   postgres:
     image: postgres:16-alpine
     container_name: task_db
+    ports:
+      - "5432:5432"
     environment:
       #PostgreSQL container initialization
       POSTGRES_DB: ${POSTGRES_DB}
