@@ -66,6 +66,7 @@ jobs:
         uses: docker/build-push-action@v6
         with:
           context: .
+          push: true
           tag: |
             ${{secrets.DOCKERHUB_USERNAME}}/task-manager:latest
             ${{secrets.DOCKERHUB_USERNAME}}/task-manager:${{ github.sha }}
