@@ -67,6 +67,6 @@ jobs:
         with:
           context: .
           push: true
-          tag: |
+          tags: |
             ${{secrets.DOCKERHUB_USERNAME}}/task-manager:latest
             ${{secrets.DOCKERHUB_USERNAME}}/task-manager:${{ github.sha }}
